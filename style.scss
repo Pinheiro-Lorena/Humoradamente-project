@@ -1,0 +1,100 @@
+// Reset e base
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #b38aac;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  font-family: 'Arial', sans-serif;
+  transition: background-color 1s ease;
+}
+
+// Título
+h1 {
+  text-align: center;
+  margin-bottom: 1.5rem;
+  font-family: 'Georgia', serif;
+  color: #260e33;
+  font-size: 4rem;
+  letter-spacing: 0.5px;
+}
+
+// Select (com emojis maiores)
+#humor {
+  appearance: none;
+  text-align: center;
+  padding: 0.75rem 1.5rem;
+  margin: 0.5rem 0 1.5rem 0;
+  border: 2px solid #260e33;
+  border-radius: 10px;
+  font-size: 1.6rem;
+  background-color: #fff;
+  color: #260e33;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-align-last: center;
+
+  option {
+    font-size: 1.6rem;
+  }
+
+  &:hover {
+    background-color: #f0e3f5;
+    transform: scale(1.02);
+  }
+
+  &:focus {
+    outline: none;
+    box-shadow: 0 0 8px rgba(38, 14, 51, 0.3);
+  }
+}
+
+// Botão
+#btnMostrar {
+  display: block;
+  margin: 0 auto;
+  padding: 0.75rem 1.5rem;
+  font-size: 1rem;
+  background-color: #260e33;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+
+  &:hover {
+    background-color: #3b1b50;
+    transform: scale(1.05);
+  }
+
+  &:active {
+    transform: scale(0.98);
+  }
+}
+
+// Mensagem (com animação suave)
+#mensagem {
+  text-align: center;
+  margin-top: 1.5rem;
+  font-size: 1.8rem;
+  color: #130f14;
+  font-weight: bold;
+  min-height: 40px;
+  opacity: 0;
+  transform: translateY(10px);
+  transition: opacity 0.5s ease, transform 0.5s ease;
+
+  &.mostrar {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+
